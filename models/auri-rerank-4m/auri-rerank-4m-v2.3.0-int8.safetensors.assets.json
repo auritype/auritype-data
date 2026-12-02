@@ -1,0 +1,1216 @@
+{
+  "schema_version": 1,
+  "model": "auri-rerank-4m-v2.3.0-int8.safetensors",
+  "model_sha256": "a0a7e91d2972373193ab84881c4c9101740303804deec4818ac701455e6bc1b3",
+  "pinned": true,
+  "assets": [
+    {
+      "path": "corpus/qingwenxian-20230002.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "eaf80123bb8cc6e4621898f75b673911"
+    },
+    {
+      "path": "corpus/qingwenxian-20230006.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "62b270b2d94404d0ac8842e70dde3f5b"
+    },
+    {
+      "path": "corpus/qingwenxian-20230007.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8d646d31d9835385a0a5b8be907278df"
+    },
+    {
+      "path": "corpus/qingwenxian-20230010.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "85c0d9de7ae4a8abe7e37d081f06cbca"
+    },
+    {
+      "path": "corpus/qingwenxian-20230017.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "1c2fdad8966e1d3b2761db10a3a26445"
+    },
+    {
+      "path": "corpus/qingwenxian-20230027.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "5b808c42d432309902c85721f06fa8bd"
+    },
+    {
+      "path": "corpus/qingwenxian-20230029.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "10cf3f37ec75af9d08dd6d9747af77b9"
+    },
+    {
+      "path": "corpus/qingwenxian-20230035.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "f2c1a1f9a4d69bdc36b7d3c2403eef2a"
+    },
+    {
+      "path": "corpus/qingwenxian-20230036.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "75efe094d0a395ef36ed394af12137a2"
+    },
+    {
+      "path": "corpus/qingwenxian-20230041.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "4392fa61392803bb1e02d400f598e9b8"
+    },
+    {
+      "path": "corpus/qingwenxian-20230047.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "0aba5ce0b17ad54c538c348e51b722fd"
+    },
+    {
+      "path": "corpus/qingwenxian-20230049.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料",
+      "owner": "中国国家版本馆",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "6ac62eca34a0a3fb48bea61eff1feb80"
+    },
+    {
+      "path": "corpus/traditional-culture.v2.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）中华传统文化数据",
+      "owner": "中国大百科全书出版社有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "88d38c16957fac99124b292b47cfe252"
+    },
+    {
+      "path": "corpus/journal-article-1.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "f059fc3c506466b730898e220b8e7809"
+    },
+    {
+      "path": "corpus/journal-article-10.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "60f6db931dd5831d674c8e4414176ed0"
+    },
+    {
+      "path": "corpus/journal-article-11.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "e75047de84d2a5853c04a34d1c49db22"
+    },
+    {
+      "path": "corpus/journal-article-12.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "afc53b53da5c47f19b9ee05fd0667c31"
+    },
+    {
+      "path": "corpus/journal-article-13.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "edbccc8e76fd61c1750fefddb9dacc96"
+    },
+    {
+      "path": "corpus/journal-article-14.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "eef745fd5fffffd2667bed3aa3a8ed2d"
+    },
+    {
+      "path": "corpus/journal-article-15.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "ff46f90a2482d9ba6d8644702e53fd10"
+    },
+    {
+      "path": "corpus/journal-article-2.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "fa71c89a80314f4b78487a8a684b0632"
+    },
+    {
+      "path": "corpus/journal-article-3.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "a79f0cbb5b8e308ada818a7dcf0de2d7"
+    },
+    {
+      "path": "corpus/journal-article-4.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "e92f3371d0d64d7836dfbf28e1616442"
+    },
+    {
+      "path": "corpus/journal-article-5.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "b55ca9cc5915a99bccb06afb502e634f"
+    },
+    {
+      "path": "corpus/journal-article-6.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "fe85e416ea221f6529cb974331c72dfa"
+    },
+    {
+      "path": "corpus/journal-article-7.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "670822f110e912d4f9e31b16a4eb875e"
+    },
+    {
+      "path": "corpus/journal-article-8.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "768f27a8d4d5abc90d2cef61417c32bd"
+    },
+    {
+      "path": "corpus/journal-article-9.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）",
+      "owner": "中国社会科学院图书馆",
+      "license": "FREE",
+      "obtained": "2026-11-12",
+      "digest": "93023e9ddaca89e133f6b6e2a85e87ca"
+    },
+    {
+      "path": "corpus/zwjcylk4-100.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "833fbe48a806714475219360e740c35c"
+    },
+    {
+      "path": "corpus/zwjcylk4-101.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "bc841c6c65f088faf186045f558251e0"
+    },
+    {
+      "path": "corpus/zwjcylk4-102.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "7845194597ba92ef99bc88b0e084bb00"
+    },
+    {
+      "path": "corpus/zwjcylk4-103.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "0d2bd6e8a2c90a1e1c3882953c127be7"
+    },
+    {
+      "path": "corpus/zwjcylk4-104.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "837edda93cbffc9fc343fa81b43e53d8"
+    },
+    {
+      "path": "corpus/zwjcylk4-105.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "a143a406e6cc50912cb78088c6ff1b02"
+    },
+    {
+      "path": "corpus/zwjcylk4-106.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "3a62be51c5c857d4eeda4e22a100e877"
+    },
+    {
+      "path": "corpus/zwjcylk4-107.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "6f412017a03b671d8b3a553c6429dfd7"
+    },
+    {
+      "path": "corpus/zwjcylk4-108.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "01891a92cb5d26f8633edebe0945ac83"
+    },
+    {
+      "path": "corpus/zwjcylk4-109.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "f2a0d379a2ad8c935c671116ec261155"
+    },
+    {
+      "path": "corpus/zwjcylk4-110.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "2069379c6d57fb4cb91a0e49641a5e61"
+    },
+    {
+      "path": "corpus/zwjcylk4-111.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "fb09244854244b589dc94532514a6f87"
+    },
+    {
+      "path": "corpus/zwjcylk4-112.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "b53f7991eb0950a93740ff63c32e7ff1"
+    },
+    {
+      "path": "corpus/zwjcylk4-113.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "7433ba0882fc675eefd11c105f4c0b5d"
+    },
+    {
+      "path": "corpus/zwjcylk4-114.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "be0001717b527c05166de1b28a93604e"
+    },
+    {
+      "path": "corpus/zwjcylk4-115.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "c0dcc00126e5a212187708c9bd81e755"
+    },
+    {
+      "path": "corpus/zwjcylk4-116.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "23e247d8aa624461d86d19c869759d19"
+    },
+    {
+      "path": "corpus/zwjcylk4-117.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "a7dd5305f7117a9bd786e80bf3c729eb"
+    },
+    {
+      "path": "corpus/zwjcylk4-118.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "3260d8157270896a2b236cd55873685d"
+    },
+    {
+      "path": "corpus/zwjcylk4-119.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "9d5762568ed6bbaa89310b0dcef8bce3"
+    },
+    {
+      "path": "corpus/zwjcylk4-120.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "081ca486973f6de3d77ded3d100c8a52"
+    },
+    {
+      "path": "corpus/zwjcylk4-81.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "b0168e496799155f7660108ea3996acd"
+    },
+    {
+      "path": "corpus/zwjcylk4-82.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8bc007bf7b04b09a63135cff9831efe4"
+    },
+    {
+      "path": "corpus/zwjcylk4-83.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "6d0cc7918eee0b1dff166164c81ebbc2"
+    },
+    {
+      "path": "corpus/zwjcylk4-84.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "9181a4369e4a64d66bffb8bce9771941"
+    },
+    {
+      "path": "corpus/zwjcylk4-85.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "4a1438064f70034fc8d389c6b5b21520"
+    },
+    {
+      "path": "corpus/zwjcylk4-86.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "dc475ff46bfd68e944a035788c83634d"
+    },
+    {
+      "path": "corpus/zwjcylk4-87.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "fe670627fd7ac2007990cc4b4ffc1b0c"
+    },
+    {
+      "path": "corpus/zwjcylk4-88.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "12f9f172f57daaef36a98ad28dba0f0f"
+    },
+    {
+      "path": "corpus/zwjcylk4-89.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "3e201f58889752a89672c2fd95d14a06"
+    },
+    {
+      "path": "corpus/zwjcylk4-90.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "3593d3b24752454d17b4b584585ed6e5"
+    },
+    {
+      "path": "corpus/zwjcylk4-91.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "a83ea2d2ae6c08fe953527327ff1fa87"
+    },
+    {
+      "path": "corpus/zwjcylk4-92.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "0f9b3f702f9b818d5c89b0c6b70c12f2"
+    },
+    {
+      "path": "corpus/zwjcylk4-93.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "de176e8ffcd771f3a1e8303275989c04"
+    },
+    {
+      "path": "corpus/zwjcylk4-94.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "d19ab30f0e1ce9385da66fd9632eee7d"
+    },
+    {
+      "path": "corpus/zwjcylk4-95.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "3577d84da6aa112c3fd30273611ef2f7"
+    },
+    {
+      "path": "corpus/zwjcylk4-96.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "558d21e5fa9f4e454cc9000068e50148"
+    },
+    {
+      "path": "corpus/zwjcylk4-97.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "5416eb901d45837d14f6febf8a3d3e93"
+    },
+    {
+      "path": "corpus/zwjcylk4-98.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "57606065e0f7c62b3943ce5e7b0c2dbc"
+    },
+    {
+      "path": "corpus/zwjcylk4-99.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0",
+      "owner": "中国网络空间安全协会",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "a15ec7718d14ac42e6ea5c6cd1acca6f"
+    },
+    {
+      "path": "corpus/bnupg-book-01.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "15072236198ed8a6779e419b537b6f28"
+    },
+    {
+      "path": "corpus/bnupg-book-02.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "560140968d2c823cd73c5c18d258f7fa"
+    },
+    {
+      "path": "corpus/bnupg-book-03.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "28817b23ee7b5050e5fb1c90fee92e75"
+    },
+    {
+      "path": "corpus/bnupg-book-04.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "0394224f32aeb01a3a6e355ecc32aca6"
+    },
+    {
+      "path": "corpus/bnupg-book-05.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "e5c2ee2c7929ab7464c24cce61ffa3a7"
+    },
+    {
+      "path": "corpus/bnupg-book-06.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "fa7934ea1ad21d3c8ecddf00cbc55592"
+    },
+    {
+      "path": "corpus/bnupg-book-07.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8b7a1f3e9fc403765f5bbfc278b57bca"
+    },
+    {
+      "path": "corpus/bnupg-book-08.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "74f29452ec3098520c7359e65c65de8b"
+    },
+    {
+      "path": "corpus/bnupg-book-09.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "a3ff19c5fee30968524b660fb733d57c"
+    },
+    {
+      "path": "corpus/bnupg-book-10.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "85653d46ae4cae4ebb45513c484a8066"
+    },
+    {
+      "path": "corpus/bnupg-book-11.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "d56ca5bc51e4063cdb95b1922e0d701e"
+    },
+    {
+      "path": "corpus/bnupg-book-12.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "7d240807d3f9d450827dc7024d8e36bf"
+    },
+    {
+      "path": "corpus/bnupg-book-13.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "5b0767a69703743f79f72ecde13f38ac"
+    },
+    {
+      "path": "corpus/bnupg-book-14.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "15d01c73cb6de39bba2d103a5ec8a106"
+    },
+    {
+      "path": "corpus/bnupg-book-15.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "501c9e827907c6c24b761015d6d18e26"
+    },
+    {
+      "path": "corpus/bnupg-book-16.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "ce08bbe023b03a77a70a3f1304f836e7"
+    },
+    {
+      "path": "corpus/bnupg-book-17.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "96d3e5c1efe841e1ea4ac02dee6c38a4"
+    },
+    {
+      "path": "corpus/bnupg-book-18.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8252f940658d9b04d7cdc85031323cf3"
+    },
+    {
+      "path": "corpus/bnupg-book-19.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "d7f6d66cf4a1a21ffd705398132cac12"
+    },
+    {
+      "path": "corpus/bnupg-book-20.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8303fa92ced2398cd90f04e8fff62115"
+    },
+    {
+      "path": "corpus/bnupg-book-21.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8212dbe3a59a0635ee5aef7fb64d9f2a"
+    },
+    {
+      "path": "corpus/bnupg-book-22.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "c86325865af4ea170fd4dbf9f4c231f1"
+    },
+    {
+      "path": "corpus/bnupg-book-23.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "0410bb8c191f633f376f049f5c4a416f"
+    },
+    {
+      "path": "corpus/bnupg-book-24.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "fd0cc37809de14f5ceae11ae2c2315f1"
+    },
+    {
+      "path": "corpus/bnupg-book-25.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "12c12a8af288e900feb512d65a732146"
+    },
+    {
+      "path": "corpus/bnupg-book-26.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "6fab23b1f98b6d697356b69d6ae943cc"
+    },
+    {
+      "path": "corpus/bnupg-book-27.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "f51088bc3667f311de5966886b9b3ab2"
+    },
+    {
+      "path": "corpus/bnupg-book-28.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "45b82c654b95cc525e2bfea3adf6001d"
+    },
+    {
+      "path": "corpus/bnupg-book-29.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "6f70ab89604ecfc6d07cb3551e26f191"
+    },
+    {
+      "path": "corpus/bnupg-book-30.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "b8e6cbe124072799d4ad0cfd379e4e5c"
+    },
+    {
+      "path": "corpus/bnupg-book-31.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "f8ac8700ef2da93c2fbf4bd081f641cc"
+    },
+    {
+      "path": "corpus/bnupg-book-32.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "e2b6f3667e5e7ff13c04c0fecdb33a57"
+    },
+    {
+      "path": "corpus/bnupg-book-33.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "3cc895fa98cd096d5c32a438f855fedb"
+    },
+    {
+      "path": "corpus/bnupg-book-34.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "b52cf576e25864fc52dd9138aee13ceb"
+    },
+    {
+      "path": "corpus/bnupg-book-35.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "4ac8892a35d9d5fff8755da954552777"
+    },
+    {
+      "path": "corpus/bnupg-book-36.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "2bbd095c1adcfffdf19ddb90e9e64cdb"
+    },
+    {
+      "path": "corpus/bnupg-book-37.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "d8e90019ed79583e42058154243e3212"
+    },
+    {
+      "path": "corpus/bnupg-book-38.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "506513e69be9cfe7a5dc27227d44a107"
+    },
+    {
+      "path": "corpus/bnupg-book-39.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "db73e8169c559d7a0f6bca361bb10c0b"
+    },
+    {
+      "path": "corpus/bnupg-book-40.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "a972188449fd6dd5a0fed04ea1b10970"
+    },
+    {
+      "path": "corpus/bnupg-book-41.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "b6fae7a51343f1fceb541cd2de1d3969"
+    },
+    {
+      "path": "corpus/bnupg-book-42.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "90ad34b0980315634c3dbb1d91278d1f"
+    },
+    {
+      "path": "corpus/bnupg-book-43.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "5ba668b1d9b0228eebe09438cde41630"
+    },
+    {
+      "path": "corpus/bnupg-book-44.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "e70fc475e8f8ee86cef2a57f15590762"
+    },
+    {
+      "path": "corpus/bnupg-book-45.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "85e242fb8305bc708494bb74e8fd7226"
+    },
+    {
+      "path": "corpus/bnupg-book-46.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "1069b85d6b70d4fe557bdb1c765c7961"
+    },
+    {
+      "path": "corpus/bnupg-book-47.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "884c4639e7649656ed6a95e83d6be24e"
+    },
+    {
+      "path": "corpus/bnupg-book-48.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "af04292c268d6937eb820c7d7a252183"
+    },
+    {
+      "path": "corpus/bnupg-book-49.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "352ce709383272f8cc30b1c7d51c0166"
+    },
+    {
+      "path": "corpus/bnupg-book-50.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "778cb7387e67b797615ca929b68d1249"
+    },
+    {
+      "path": "corpus/bnupg-book-51.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "5e11449c3c34bf2789a33e96ab53443b"
+    },
+    {
+      "path": "corpus/bnupg-book-52.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "6e657a589116c2ffaba5f8f07c248733"
+    },
+    {
+      "path": "corpus/bnupg-book-53.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "5fb84707dcc676e105d606e150e59d6f"
+    },
+    {
+      "path": "corpus/bnupg-book-54.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "e2ac5e22f26f618f7f5df8faea8ec868"
+    },
+    {
+      "path": "corpus/bnupg-book-55.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "c762b1017ae3e11bb1a8ff928131fbd0"
+    },
+    {
+      "path": "corpus/bnupg-book-56.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "096e058d347f488f1ca082df76cf922e"
+    },
+    {
+      "path": "corpus/bnupg-book-57.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "03538df48fa2f6ba74579132642e28f6"
+    },
+    {
+      "path": "corpus/bnupg-book-58.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "da15f124e237c7707c6b14d64e714242"
+    },
+    {
+      "path": "corpus/bnupg-book-59.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "dfd3db829622db35dbdbf69db1b3efb9"
+    },
+    {
+      "path": "corpus/bnupg-book-60.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "a99b4feea48344ee68d6942e4c3807ec"
+    },
+    {
+      "path": "corpus/bnupg-book-61.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "37a171ac7db9c992f575d33492610934"
+    },
+    {
+      "path": "corpus/bnupg-book-62.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "5fcb584497387648fb93bd57abb90cc3"
+    },
+    {
+      "path": "corpus/bnupg-book-63.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "7e61f45b30279d1b2ca8fcc11becf9cd"
+    },
+    {
+      "path": "corpus/bnupg-book-64.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "656ae49881787252749641f1575f142d"
+    },
+    {
+      "path": "corpus/bnupg-book-65.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "54fad2c94a30a02a20964c6c0a10a916"
+    },
+    {
+      "path": "corpus/bnupg-book-66.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "bc1fff79811724ffb6e11aa03db75c40"
+    },
+    {
+      "path": "corpus/bnupg-book-67.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "c214e450e3e6ac1fcee462bbe95777ab"
+    },
+    {
+      "path": "corpus/bnupg-book-68.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "e82a1aade35dd5cc7d828d2c4520914b"
+    },
+    {
+      "path": "corpus/bnupg-book-69.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "0a55aa4c5e67d0f291a17e29e0739fc1"
+    },
+    {
+      "path": "corpus/bnupg-book-70.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "0e4e418af185ad95dcc4f9628537c136"
+    },
+    {
+      "path": "corpus/bnupg-book-71.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "d6d877a46eff8669c653150d2b00f430"
+    },
+    {
+      "path": "corpus/bnupg-book-72.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "9b2c2a6112cfa7ac32b124c0c72ccbd4"
+    },
+    {
+      "path": "corpus/bnupg-book-73.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "d94a8ca91506d7615c35c4897f5c4c0e"
+    },
+    {
+      "path": "corpus/bnupg-book-74.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8775cdaecd4a54876c4da358a66f00fe"
+    },
+    {
+      "path": "corpus/bnupg-book-75.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "1733bfb9f637060c966ee821a558694a"
+    },
+    {
+      "path": "corpus/bnupg-book-76.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "bf6dbf3aee7fb8d3a45b966252d6d151"
+    },
+    {
+      "path": "corpus/bnupg-book-77.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "08b15e89e20707804f8ed3345eb2edfc"
+    },
+    {
+      "path": "corpus/bnupg-book-78.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "73e46a26f98030574f9de84142875316"
+    },
+    {
+      "path": "corpus/bnupg-book-79.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "8c20d379a1298f4d43fc0ed54c5e3514"
+    },
+    {
+      "path": "corpus/bnupg-book-80.v1.txt",
+      "source": "中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0",
+      "owner": "北京师范大学出版社（集团）有限公司",
+      "license": "中文互联网语料平台LICENSE",
+      "obtained": "2026-11-12",
+      "digest": "e1581ee2667a779989efc6cf3fdc4676"
+    },
+    {
+      "path": "corpus/de-particles.v1.txt",
+      "source": "hand-authored pronoun/particle drills (corpus/ta.txt + corpus/de.txt cleaned & template-expanded)",
+      "owner": "auri-rerank-model project",
+      "license": "MIT",
+      "obtained": "2026-11-23",
+      "digest": "8a436f90aa6bce4e60d970cd377db143"
+    },
+    {
+      "path": "corpus/ta-pronoun.v2.txt",
+      "source": "hand-authored pronoun/particle drills (corpus/ta.txt + corpus/de.txt cleaned & template-expanded)",
+      "owner": "auri-rerank-model project",
+      "license": "MIT",
+      "obtained": "2026-11-23",
+      "digest": "7b859cbf6f435604ef8647e56251a494"
+    },
+    {
+      "path": "corpus/lccc.v2.txt",
+      "source": "https://github.com/thu-coai/CDial-GPT",
+      "owner": "清华 CoAI 组（CDial-GPT）",
+      "license": "MIT",
+      "obtained": "2026-11-12",
+      "digest": "c061dd516c37e13c9245b9b7d91c72c4"
+    }
+  ]
+}

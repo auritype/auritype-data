@@ -1,0 +1,9 @@
+/dist/
+/downloaded/
+*.alx
+*.alx.zst
+*.safetensors
+*.deb
+*.rpm
+*.changes
+*.buildinfo

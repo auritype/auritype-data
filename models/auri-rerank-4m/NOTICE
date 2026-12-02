@@ -1,0 +1,45 @@
+NOTICE — Upstream Training Corpora for auri-rerank-4m v2.2.0
+
+This model was trained on corpora originating from 7 distinct source(s):
+
+1. 清华 CoAI 组（CDial-GPT）
+   License : MIT
+   Source  : https://github.com/thu-coai/CDial-GPT
+   Obtained: 2026-11-12
+   Shards  : 1
+
+2. 中国国家版本馆
+   License : 中文互联网语料平台LICENSE
+   Source  : 中文互联网语料平台（https://corpus.cybersac.cn/）国家版本馆明清文献语料
+   Obtained: 2026-11-12
+   Shards  : 12
+
+3. 中国大百科全书出版社有限公司
+   License : 中文互联网语料平台LICENSE
+   Source  : 中文互联网语料平台（https://corpus.cybersac.cn/）中华传统文化数据
+   Obtained: 2026-11-12
+   Shards  : 1
+
+4. 中国社会科学院图书馆
+   License : FREE
+   Source  : 中文互联网语料平台（https://corpus.cybersac.cn/）· 国家哲学社会科学文献中心中文期刊数据集（JournalArticle2013_2023）
+   Obtained: 2026-11-12
+   Shards  : 15
+
+5. 中国网络空间安全协会
+   License : 中文互联网语料平台LICENSE
+   Source  : 中文互联网语料平台（https://corpus.cybersac.cn/）· 中文互联网基础语料4.0
+   Obtained: 2026-11-12
+   Shards  : 40
+
+6. 北京师范大学出版社（集团）有限公司
+   License : 中文互联网语料平台LICENSE
+   Source  : 中文互联网语料平台（https://corpus.cybersac.cn/）BNUPG_Book_Dataset_1.0
+   Obtained: 2026-11-12
+   Shards  : 80
+
+7. auri-rerank-model project
+   License : MIT
+   Source  : hand-authored pronoun/particle drills (corpus/ta.txt + corpus/de.txt cleaned & template-expanded)
+   Obtained: 2026-11-23
+   Shards  : 3

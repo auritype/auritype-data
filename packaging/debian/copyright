@@ -1,0 +1,28 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: auritype-data
+Upstream-Contact: AuriType Group <dev@auritype.com>
+Source: https://github.com/auritype/auritype-data
+
+Files: *
+Copyright: 2026 AuriType Group <dev@auritype.com>
+License: BSD-3-Clause
+
+Files: lexicons/pinyin/*
+Copyright: amzxyz and the rime-wanxiang contributors
+License: CC-BY-4.0
+Comment:
+ Derived from https://github.com/amzxyz/rime-wanxiang (CC BY 4.0).
+
+Files: lexicons/wubi86/*
+Copyright: rime-frost contributors
+License: GPL-3.0-only
+
+Files: lexicons/wubi98/*
+Copyright: 98wubi-tables contributors
+License: public-domain
+
+Files: models/auri-rerank-4m/*
+Copyright: 2026 AuriType Group <dev@auritype.com>
+License: LicenseRef-AuriRerank-Model
+Comment:
+ See /usr/share/auritype/models/auri-rerank-4m.LICENSE and NOTICE.

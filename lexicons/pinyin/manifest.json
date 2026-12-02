@@ -1,0 +1,25 @@
+{
+  "schema": "auri.v8.release/1",
+  "generation": 1,
+  "previous_generation": null,
+  "created_unix": 1795660817,
+  "segments": [
+    {
+      "role": "base",
+      "path": "segments/base-1.alx",
+      "size": 108597248,
+      "sha256": "8f093165eb93d69bc7015bc95bc5ee647566de49b3a91c5a98db988840d667c4",
+      "segment_uuid": "bae1178313a48c26b53ea40cd544ab80",
+      "dataset_uuid": "e4e7ff447bf58db6bd5216e8dceb4096",
+      "codec_uuid": "a411e001000140008000000000000001",
+      "codec_schema": 1,
+      "normalization_id": 4082577296,
+      "order_policy_id": 1,
+      "comparator_id": 2,
+      "header_generation": 1,
+      "record_count": 2198401,
+      "index_size_bytes": 43334160
+    }
+  ],
+  "gates": {}
+}

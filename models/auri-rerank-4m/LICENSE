@@ -1,0 +1,10 @@
+auri-rerank-4m v2.2.0 — Model Weights License (LicenseRef-AuriRerank-Model)
+
+This model artifact is trained on multiple Chinese text corpora, including corpora
+governed by platform-specific corpus licenses (see NOTICE for the complete list of
+upstream corpus owners, licenses, and sources).
+
+Redistribution and use of these model weights are subject to all applicable terms and
+restrictions of the upstream corpus licenses listed in NOTICE. No permissive open-source
+license (such as MIT, Apache-2.0, or CC BY) is implied where upstream corpus terms
+impose additional obligations or restrictions.

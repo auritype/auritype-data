@@ -1,0 +1,43 @@
+Source: auritype-data
+Section: misc
+Priority: optional
+Maintainer: AuriType Group <dev@auritype.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/auritype/auritype-data
+
+Package: auritype-pinyin-data
+Section: misc
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ libauri1 (>= 2.0.0)
+Description: static Pinyin lexicon data for AuriType (AURILEX)
+ Memory-mapped read-only Pinyin lexicon segment derived from rime-wanxiang
+ (CC-BY-4.0). Shared across IBus, Fcitx5, and Wayland frontends.
+
+Package: auritype-wubi-data
+Section: misc
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ libauri1 (>= 2.0.0)
+Description: static Wubi 86/98 lexicon data for AuriType (AURILEX)
+ Memory-mapped read-only Wubi 86 (GPL-3.0-only, rime-frost) and Wubi 98
+ (UNLICENSE, 98wubi-tables) lexicon segments.
+
+Package: auritype-model-4m
+Section: non-free/misc
+Architecture: all
+Multi-Arch: foreign
+Depends:
+ ${misc:Depends},
+ libauri1 (>= 2.0.0)
+Description: optional on-device 4M neural rerank weights for AuriType
+ Quantized int8 safetensors weights for synchronous candidate noise filtering
+ installed to /usr/share/auritype/models/auri-rerank-4m.safetensors.
+ Packaged separately under LicenseRef-AuriRerank-Model so DFSG-free frontends
+ only Recommend this package and degrade gracefully when omitted.

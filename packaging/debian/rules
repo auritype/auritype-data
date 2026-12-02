@@ -1,0 +1,29 @@
+#!/usr/bin/make -f
+
+AURI_DATA_STAGE ?= $(CURDIR)/downloaded
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	@set -e; \
+	root="$(CURDIR)/debian/tmp"; \
+	for space in pinyin wubi86 wubi98; do \
+		src="$(AURI_DATA_STAGE)/lexicons/$$space"; \
+		dst="$$root/usr/share/auritype/lexicons/$$space"; \
+		man="$$src/manifest.json"; \
+		test -f "$$man" || { echo "ERROR: missing $$man" >&2; exit 1; }; \
+		seg=$$(sed -n 's/.*"path": *"\([^"]*\)".*/\1/p' "$$man" | head -n1); \
+		sha=$$(sed -n 's/.*"sha256": *"\([0-9a-f]*\)".*/\1/p' "$$man" | head -n1); \
+		test -f "$$src/$$seg" || { echo "ERROR: missing $$src/$$seg" >&2; exit 1; }; \
+		echo "$$sha  $$src/$$seg" | sha256sum -c --quiet -; \
+		install -d "$$dst/segments"; \
+		install -m 644 "$$man" "$$dst/manifest.json"; \
+		install -m 644 "$$src/$$seg" "$$dst/$$seg"; \
+	done; \
+	install -D -m 644 "$(AURI_DATA_STAGE)/models/auri-rerank-4m.safetensors" \
+		"$$root/usr/share/auritype/models/auri-rerank-4m.safetensors"; \
+	install -D -m 644 "$(CURDIR)/models/auri-rerank-4m/LICENSE" \
+		"$$root/usr/share/auritype/models/auri-rerank-4m.LICENSE"; \
+	install -D -m 644 "$(CURDIR)/models/auri-rerank-4m/NOTICE" \
+		"$$root/usr/share/auritype/models/auri-rerank-4m.NOTICE"

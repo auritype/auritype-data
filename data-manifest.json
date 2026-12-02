@@ -1,0 +1,57 @@
+{
+  "schema": "auritype.data.manifest/1",
+  "default_mirror": "https://github.com/auritype/auritype-data/releases/download",
+  "min_libauri_version": "2.1.0",
+  "lexicons_tag": "lexicons-v20261202",
+  "model_4m_tag": "model-4m-v2.3.0",
+  "profiles": {
+    "full": {
+      "description": "Full desktop & mobile lexicon set (read-only mmap, 16K/64K page safe)",
+      "lexicons": {
+        "pinyin": {
+          "license": "CC-BY-4.0",
+          "codec_schema": 1,
+          "manifest_path": "lexicons-v20261202/pinyin-manifest.json",
+          "raw_path": "lexicons-v20261202/pinyin-base-1.alx",
+          "raw_sha256": "8f093165eb93d69bc7015bc95bc5ee647566de49b3a91c5a98db988840d667c4",
+          "raw_size": 108597248,
+          "zst_path": "lexicons-v20261202/pinyin-base-1.alx.zst",
+          "zst_sha256": "b3f4ef7bae4041a747f286d20e91767c9d1ee326f5f2aa1e8ccf56bbf457dbba",
+          "zst_size": 57064371
+        },
+        "wubi86": {
+          "license": "GPL-3.0-only",
+          "codec_schema": 1,
+          "manifest_path": "lexicons-v20261202/wubi86-manifest.json",
+          "raw_path": "lexicons-v20261202/wubi86-base-1.alx",
+          "raw_sha256": "d951a58476afd6e384c0b4991ad69d565c53a4605d9fe82e7fd2c9ad8b838c7f",
+          "raw_size": 8052736,
+          "zst_path": "lexicons-v20261202/wubi86-base-1.alx.zst",
+          "zst_sha256": "c8fc6fb2a48d0cfb63481aba36ab0c5e83b17e8fcc54e3fe6a327125ce549b66",
+          "zst_size": 3581450
+        },
+        "wubi98": {
+          "license": "UNLICENSE",
+          "codec_schema": 1,
+          "manifest_path": "lexicons-v20261202/wubi98-manifest.json",
+          "raw_path": "lexicons-v20261202/wubi98-base-1.alx",
+          "raw_sha256": "bd8fca1114be89205958c1fb1a6b34d1580c75c85dba5b85f2c31d461b514754",
+          "raw_size": 4345856,
+          "zst_path": "lexicons-v20261202/wubi98-base-1.alx.zst",
+          "zst_sha256": "da20e7d7a78516c6824306b1bc117eb2ff04b2d1561fb870b48d532add49509c",
+          "zst_size": 1350291
+        }
+      }
+    }
+  },
+  "models": {
+    "auri-rerank-4m": {
+      "version": "2.3.0",
+      "license": "LicenseRef-AuriRerank-Model",
+      "dfsg_free": false,
+      "path": "model-4m-v2.3.0/auri-rerank-4m-v2.3.0-int8.safetensors",
+      "sha256": "a0a7e91d2972373193ab84881c4c9101740303804deec4818ac701455e6bc1b3",
+      "size": 4393192
+    }
+  }
+}
