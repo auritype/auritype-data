@@ -1,3 +1,12 @@
+auritype-data (2026.12.18-1) unstable; urgency=medium
+
+  * Add CC-BY-4.0 LICENSE for the pinyin space and a root BSD-3 LICENSE;
+    stage-lexicons now bundles per-space LICENSE/README into release assets.
+  * validate-data verifies staged lexicon/model binaries against
+    data-manifest SHA-256 entries and per-space manifests.
+
+ -- AuriType Group <dev@auritype.com>  Fri, 18 Dec 2026 18:15:00 +0800
+
 auritype-data (2026.12.02-1) unstable; urgency=medium
 
   * Initial standalone cross-platform data & model distribution release.
