@@ -100,6 +100,13 @@ for space in "${SPACES[@]}"; do
     || cp "${ROOT}/lexicons/${space}/segments/base-1.alx" "${ASSET_DIR}/${space}-base-1.alx"
   cp -al "${ROOT}/lexicons/${space}/segments/base-1.alx.zst" "${ASSET_DIR}/${space}-base-1.alx.zst" 2>/dev/null \
     || cp "${ROOT}/lexicons/${space}/segments/base-1.alx.zst" "${ASSET_DIR}/${space}-base-1.alx.zst"
+  # Per-space license/readme ride along with the assets (CC-BY/GPL attribution).
+  for extra in LICENSE README.md; do
+    if [ -f "${ROOT}/lexicons/${space}/${extra}" ]; then
+      cp -al "${ROOT}/lexicons/${space}/${extra}" "${ASSET_DIR}/${space}-${extra}" 2>/dev/null \
+        || cp "${ROOT}/lexicons/${space}/${extra}" "${ASSET_DIR}/${space}-${extra}"
+    fi
+  done
 done
 
 bash "${ROOT}/scripts/validate-data.sh"
