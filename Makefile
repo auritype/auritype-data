@@ -10,10 +10,12 @@ STAGE  ?= $(ROOT)
 PREFIX ?= /usr
 # Flat-mirror export: MIRROR_OUT=dir (directory mode) or TAR=zst|tar (single archive)
 MIRROR_OUT ?= $(ROOT)/dist/mirror
+# Lexicon build root (libauri OUT=) consumed by stage-lexicons
+BUILD_OUT ?= $(ROOT)/../libauri/data/lexicons
 
 .DEFAULT_GOAL := help
 
-.PHONY: help fetch install debs rpms check-version validate export-mirror
+.PHONY: help fetch install debs rpms check-version validate export-mirror stage-lexicons
 
 help:
 	@echo "Usage: make [target]"
@@ -29,6 +31,8 @@ help:
 	@echo "  rpms          Build the same packages as .rpm into dist/rpms"
 	@echo "  check-version Verify VERSION <-> packaging/debian/changelog"
 	@echo "  validate      Validate data-manifest.json + lexicon/model metadata (CI, no network)"
+	@echo "  stage-lexicons Stage a libauri lexicon build (BUILD_OUT=...) into lexicons/:"
+	@echo "                refresh manifest hashes + .alx.zst, assemble dist/release-assets/<tag>/"
 	@echo ""
 	@echo "Development install and release packages use the same files."
 
@@ -37,6 +41,10 @@ check-version:
 
 validate: check-version
 	bash "$(ROOT)/scripts/validate-data.sh"
+
+# Maintainer publish step: libauri build root -> this repo's stage + release assets.
+stage-lexicons:
+	bash "$(ROOT)/scripts/stage-lexicons.sh" "$(BUILD_OUT)"
 
 fetch:
 	bash "$(ROOT)/scripts/fetch-data.sh" --out "$(STAGE)"

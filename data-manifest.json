@@ -168,7 +168,14 @@
       "dfsg_free": false,
       "path": "model-4m-v2.3.0/auri-rerank-4m-v2.3.0-int8.safetensors",
       "sha256": "a0a7e91d2972373193ab84881c4c9101740303804deec4818ac701455e6bc1b3",
-      "size": 4393192
+      "size": 4393192,
+      "build_input": {
+        "note": "Weights are trained/exported by the maintainer-local auri-rerank-model project (unpublished); only the exported weights and this provenance record are published here.",
+        "trainer": "../../auri-rerank-model (pipeline/release/release.py)",
+        "assets_record": "models/auri-rerank-4m/auri-rerank-4m-v2.3.0-int8.safetensors.assets.json",
+        "training_corpora": "per-shard source/license/obtained/digest recorded in the assets record and NOTICE",
+        "channel_cost": "libauri repo data/models/channel-cost-v1.txt (installed by libauri to DATADIR/models; sourced from the same pipeline release output)"
+      }
     }
   }
 }

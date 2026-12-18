@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
 # Validate data-manifest.json and the in-repo lexicon/model metadata.
-# No network and no downloaded binaries required; suitable for CI.
+# No network required; suitable for CI. When staged binaries are present
+# (maintainer stage or post-fetch tree), their SHA-256/size are also verified
+# against data-manifest.json and the tracked per-space manifests.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 
 python3 - "${ROOT}" <<'PY'
+import hashlib
 import json
 import pathlib
 import sys
@@ -70,6 +73,39 @@ else:
     for name in ("LICENSE", "NOTICE", "SHA256SUMS"):
         if not (root / "models" / "auri-rerank-4m" / name).is_file():
             err(f"auri-rerank-4m: missing models/auri-rerank-4m/{name}")
+
+def sha256_of(p):
+    h = hashlib.sha256()
+    with p.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+def check_file(label, p, want_sha, want_size):
+    if want_sha and sha256_of(p) != want_sha:
+        err(f"{label}: sha256 mismatch for {p.relative_to(root)}")
+    if want_size is not None and p.stat().st_size != want_size:
+        err(f"{label}: size mismatch for {p.relative_to(root)}")
+
+for space in ("pinyin", "wubi86", "wubi98"):
+    item = lexicons.get(space, {})
+    seg = root / "lexicons" / space / "segments" / "base-1.alx"
+    if seg.is_file():
+        check_file(space, seg, item.get("raw_sha256"), item.get("raw_size"))
+        try:
+            local = json.loads((root / "lexicons" / space / "manifest.json").read_text(encoding="utf-8"))
+            seg0 = local["segments"][0]
+            if seg0.get("sha256") != item.get("raw_sha256") or seg0.get("size") != item.get("raw_size"):
+                err(f"{space}: lexicons/{space}/manifest.json disagrees with data-manifest.json raw hash/size")
+        except Exception as exc:  # noqa: BLE001
+            err(f"{space}: cannot parse tracked manifest.json: {exc}")
+    zst = seg.with_name("base-1.alx.zst")
+    if zst.is_file() and item.get("zst_sha256"):
+        check_file(f"{space}.zst", zst, item.get("zst_sha256"), item.get("zst_size"))
+
+model_file = root / "models" / "auri-rerank-4m.safetensors"
+if model_file.is_file() and model.get("sha256"):
+    check_file("auri-rerank-4m", model_file, model.get("sha256"), model.get("size"))
 
 if errors:
     for line in errors:
