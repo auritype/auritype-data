@@ -17,6 +17,11 @@ binaries are distributed via GitHub Releases and mirrorable via `AURI_DATA_MIRRO
 
 ## Development install (deb and rpm hosts)
 
+Prerequisites: `make fetch` needs `python3`, `curl` and `zstd`
+(`sudo apt install python3 curl zstd`). Building packages additionally needs
+`build-essential debhelper dpkg-dev` for `.deb` (`make debs`) or Docker /
+`rpm-build` for `.rpm` (`make rpms`).
+
 `make fetch` downloads the binaries. `sudo make install` copies them to
 `/usr/share/auritype/{lexicons,models}`. That is the same tree the `.deb` and
 `.rpm` packages install; the package format is not a prerequisite for developing.

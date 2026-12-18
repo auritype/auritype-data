@@ -18,14 +18,15 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends \
-            python3 zstd debhelper dpkg-dev rpm
+            python3 zstd debhelper dpkg-dev rpm shellcheck
       - name: Version gate (VERSION <-> changelog)
         run: bash scripts/check-version.sh
       - name: Manifest & metadata validation (no network, no binaries)
         run: bash scripts/validate-data.sh
-      - name: Shell syntax check
+      - name: Shell syntax + lint check (error severity)
         run: |
           for s in scripts/*.sh; do bash -n "$s"; done
+          shellcheck -S error scripts/*.sh
       - name: Packaging metadata sanity (changelog parses, manifest parses)
         run: |
           dpkg-parsechangelog -l packaging/debian/changelog > /dev/null
