@@ -4,11 +4,11 @@
 #
 # Usage:
 #   sudo make install
-#   DESTDIR=/tmp/stage bash scripts/install-data.sh [downloaded-dir]
+#   DESTDIR=/tmp/stage bash scripts/install-data.sh [data-root]
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-STAGE="${1:-${ROOT}/downloaded}"
+STAGE="${1:-${ROOT}}"
 PREFIX="${PREFIX:-/usr}"
 DESTDIR="${DESTDIR:-}"
 SHARE="${DESTDIR}${PREFIX}/share/auritype"

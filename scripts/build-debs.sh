@@ -3,7 +3,7 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-DATA_STAGE="${1:-${ROOT}/downloaded}"
+DATA_STAGE="${1:-${ROOT}}"
 OUT_DIR="${2:-${ROOT}/dist/packages}"
 
 bash "${ROOT}/scripts/check-version.sh"
@@ -14,7 +14,12 @@ trap 'rm -rf "${STAGE}"' EXIT
 
 SRC="${STAGE}/auritype-data"
 mkdir -p "${SRC}"
-cp -a "${ROOT}/models" "${ROOT}/lexicons" "${SRC}/"
+# Copy tracked metadata only; debian/rules reads binaries from AURI_DATA_STAGE.
+tar -C "${ROOT}" \
+  --exclude='*.alx' \
+  --exclude='*.alx.zst' \
+  --exclude='*.safetensors' \
+  -cf - models lexicons | tar -C "${SRC}" -xf -
 cp -a "${ROOT}/packaging/debian" "${SRC}/debian"
 chmod +x "${SRC}/debian/rules"
 

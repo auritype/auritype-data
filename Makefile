@@ -6,7 +6,7 @@ SHELL := /bin/bash
 .SHELLFLAGS := -eu -o pipefail -c
 
 ROOT   := $(abspath $(dir $(lastword $(MAKEFILE_LIST))))
-STAGE  ?= $(ROOT)/downloaded
+STAGE  ?= $(ROOT)
 PREFIX ?= /usr
 # Flat-mirror export: MIRROR_OUT=dir (directory mode) or TAR=zst|tar (single archive)
 MIRROR_OUT ?= $(ROOT)/dist/mirror
@@ -18,7 +18,7 @@ MIRROR_OUT ?= $(ROOT)/dist/mirror
 help:
 	@echo "Usage: make [target]"
 	@echo ""
-	@echo "  fetch         Download lexicons and the optional 4M model into $(STAGE)"
+	@echo "  fetch         Download lexicons and the optional 4M model into lexicons/ and models/"
 	@echo "                Override the source with AURI_DATA_MIRROR (URL or file:// directory),"
 	@echo "                or one flat AURI_MIRROR directory holding every asset by basename."
 	@echo "  export-mirror Build one flat mirror dir (MIRROR_OUT=$(MIRROR_OUT)) for AURI_MIRROR:"
@@ -56,11 +56,11 @@ install:
 	PREFIX="$(PREFIX)" DESTDIR="$(DESTDIR)" bash "$(ROOT)/scripts/install-data.sh" "$(STAGE)"
 
 debs: check-version
-	@test -f "$(STAGE)/lexicons/pinyin/manifest.json" \
-	  || { echo "ERROR: missing $(STAGE). Run 'make fetch' first." >&2; exit 1; }
+	@test -f "$(STAGE)/lexicons/pinyin/segments/base-1.alx" \
+	  || { echo "ERROR: missing $(STAGE)/lexicons/pinyin/segments/base-1.alx. Run 'make fetch' first." >&2; exit 1; }
 	bash "$(ROOT)/scripts/build-debs.sh" "$(STAGE)" "$(ROOT)/dist/packages"
 
 rpms: check-version
-	@test -f "$(STAGE)/lexicons/pinyin/manifest.json" \
-	  || { echo "ERROR: missing $(STAGE). Run 'make fetch' first." >&2; exit 1; }
+	@test -f "$(STAGE)/lexicons/pinyin/segments/base-1.alx" \
+	  || { echo "ERROR: missing $(STAGE)/lexicons/pinyin/segments/base-1.alx. Run 'make fetch' first." >&2; exit 1; }
 	bash "$(ROOT)/scripts/build-rpms.sh" "$(STAGE)" "$(ROOT)/dist/rpms"

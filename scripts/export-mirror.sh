@@ -98,7 +98,7 @@ while i < len(args):
     i += 1
 
 data = json.loads((root / "data-manifest.json").read_text(encoding="utf-8"))
-downloaded = root / "downloaded"
+stage_root = pathlib.Path(os.environ.get("AURI_DATA_STAGE") or root)
 
 
 def sha256_file(p: pathlib.Path) -> str:
@@ -126,21 +126,21 @@ data_src = sibling("AURITYPE_DATA_SRC", ".")
 lexicons = data["profiles"]["full"]["lexicons"]
 missing = []
 for name, item in lexicons.items():
-    seg = downloaded / "lexicons" / name / "segments" / "base-1.alx"
+    seg = stage_root / "lexicons" / name / "segments" / "base-1.alx"
     if not (seg.is_file() and sha256_file(seg) == item["raw_sha256"]):
         missing.append(f"lexicon {name}")
 model_item = data["models"]["auri-rerank-4m"]
-model_seg = downloaded / "models" / "auri-rerank-4m.safetensors"
+model_seg = stage_root / "models" / "auri-rerank-4m.safetensors"
 if want_model and not (model_seg.is_file() and sha256_file(model_seg) == model_item["sha256"]):
     missing.append("model-4m")
 
 if missing and not no_fetch:
     print(f"== Fetching missing assets ({', '.join(missing)}) via scripts/fetch-data.sh ==")
-    subprocess.run([str(root / "scripts" / "fetch-data.sh"), "--out", str(downloaded)],
+    subprocess.run([str(root / "scripts" / "fetch-data.sh"), "--out", str(stage_root)],
                    check=True)
     missing = []
     for name, item in lexicons.items():
-        seg = downloaded / "lexicons" / name / "segments" / "base-1.alx"
+        seg = stage_root / "lexicons" / name / "segments" / "base-1.alx"
         if not (seg.is_file() and sha256_file(seg) == item["raw_sha256"]):
             missing.append(f"lexicon {name}")
     if want_model and not (model_seg.is_file() and sha256_file(model_seg) == model_item["sha256"]):
@@ -222,7 +222,7 @@ else:
 exports = []
 for name, item in lexicons.items():
     exports.append((f"{name}-base-1.alx",
-                    downloaded / "lexicons" / name / "segments" / "base-1.alx",
+                    stage_root / "lexicons" / name / "segments" / "base-1.alx",
                     item["raw_sha256"]))
     exports.append((f"{name}-manifest.json",
                     root / "lexicons" / name / "manifest.json", None))

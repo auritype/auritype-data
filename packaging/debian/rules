@@ -1,6 +1,6 @@
 #!/usr/bin/make -f
 
-AURI_DATA_STAGE ?= $(CURDIR)/downloaded
+AURI_DATA_STAGE ?= $(CURDIR)
 
 %:
 	dh $@

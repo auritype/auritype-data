@@ -21,7 +21,7 @@ set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 MANIFEST="${ROOT}/data-manifest.json"
-OUT="${ROOT}/downloaded"
+OUT="${ROOT}"
 FORMAT="zst"
 ONLY="pinyin,wubi86,wubi98,model-4m"
 MIRROR_MODE="default"
@@ -155,10 +155,12 @@ for name, item in data["profiles"]["full"]["lexicons"].items():
     dst.parent.mkdir(parents=True, exist_ok=True)
     man_dst = out / "lexicons" / name / "manifest.json"
     # The release manifest is tracked in this repo; prefer it so mirrors
-    # never need to carry *-manifest.json files.
+    # never need to carry *-manifest.json files. Skip copy when --out is the
+    # repo root itself (already in place).
     inrepo_man = pathlib.Path(repo_root) / "lexicons" / name / "manifest.json"
     if inrepo_man.is_file():
-        shutil.copy2(inrepo_man, man_dst)
+        if inrepo_man.resolve() != man_dst.resolve():
+            shutil.copy2(inrepo_man, man_dst)
     else:
         fetch(item["manifest_path"], man_dst)
     if dst.is_file() and sha256_file(dst) == item["raw_sha256"]:

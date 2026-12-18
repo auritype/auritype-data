@@ -36,7 +36,7 @@ Quantized int8 safetensors weights for synchronous candidate noise filtering.
 
 %install
 SRC_ROOT="${AURI_SRC_ROOT:-%{_builddir}}"
-STAGE="${AURI_DATA_STAGE:-${SRC_ROOT}/downloaded}"
+STAGE="${AURI_DATA_STAGE:-${SRC_ROOT}}"
 for space in pinyin wubi86 wubi98; do
   man="${STAGE}/lexicons/${space}/manifest.json"
   test -f "${man}" || { echo "ERROR: missing ${man}" >&2; exit 1; }

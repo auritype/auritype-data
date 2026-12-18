@@ -3,15 +3,15 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-STAGE="${1:-${ROOT}/downloaded}"
+STAGE="${1:-${ROOT}}"
 OUT_DIR="${2:-${ROOT}/dist/rpms}"
 
 command -v rpmbuild >/dev/null 2>&1 || {
   echo "ERROR: rpmbuild is required (dnf install rpm-build)" >&2
   exit 1
 }
-[ -f "${STAGE}/lexicons/pinyin/manifest.json" ] || {
-  echo "ERROR: missing ${STAGE}/lexicons/pinyin/manifest.json. Run 'make fetch' first." >&2
+[ -f "${STAGE}/lexicons/pinyin/segments/base-1.alx" ] || {
+  echo "ERROR: missing ${STAGE}/lexicons/pinyin/segments/base-1.alx. Run 'make fetch' first." >&2
   exit 1
 }
 
