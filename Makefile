@@ -15,7 +15,7 @@ BUILD_OUT ?= $(ROOT)/../libauri/data/lexicons
 
 .DEFAULT_GOAL := help
 
-.PHONY: help fetch install debs rpms check-version validate export-mirror stage-lexicons
+.PHONY: help fetch install debs rpms check-version validate export-mirror stage-lexicons clean distclean
 
 help:
 	@echo "Usage: make [target]"
@@ -31,6 +31,8 @@ help:
 	@echo "  rpms          Build the same packages as .rpm into dist/rpms"
 	@echo "  check-version Verify VERSION <-> packaging/debian/changelog"
 	@echo "  validate      Validate data-manifest.json + lexicon/model metadata (CI, no network)"
+	@echo "  clean         Remove dist/ build outputs (packages, mirror, release assets)"
+	@echo "  distclean     clean + remove fetched stage binaries (fresh-clone state)"
 	@echo "  stage-lexicons Stage a libauri lexicon build (BUILD_OUT=...) into lexicons/:"
 	@echo "                refresh manifest hashes + .alx.zst, assemble dist/release-assets/<tag>/"
 	@echo ""
@@ -41,6 +43,15 @@ check-version:
 
 validate: check-version
 	bash "$(ROOT)/scripts/validate-data.sh"
+
+# clean: build outputs only (dist/). distclean: also drop fetched stage
+# binaries so the tree matches a fresh clone (tracked manifests/licenses stay).
+clean:
+	rm -rf "$(ROOT)/dist"
+	find "$(ROOT)/scripts" -type d -name __pycache__ -prune -exec rm -rf {} +
+
+distclean: clean
+	rm -f $(ROOT)/lexicons/*/segments/*.alx $(ROOT)/lexicons/*/segments/*.alx.zst $(ROOT)/models/*.safetensors
 
 # Maintainer publish step: libauri build root -> this repo's stage + release assets.
 stage-lexicons:
