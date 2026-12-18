@@ -17,7 +17,86 @@
           "raw_size": 108597248,
           "zst_path": "lexicons-v20261202/pinyin-base-1.alx.zst",
           "zst_sha256": "b3f4ef7bae4041a747f286d20e91767c9d1ee326f5f2aa1e8ccf56bbf457dbba",
-          "zst_size": 57064371
+          "zst_size": 57064371,
+          "build_input": {
+            "note": "Build input is the unpublished private corpus (sibling auritype-corpus); only this provenance record is published.",
+            "corpus_path": "../auritype-corpus/wanxiang/dicts",
+            "source_url": "https://github.com/amzxyz/rime-wanxiang-data",
+            "source_license": "CC-BY-4.0",
+            "converter": "libauri: make lexicon-build-pinyin (EXCLUDE=abbrev,t9_abbrev,mixed,cuoyin,fangyan)",
+            "files": [
+              {
+                "path": "jichu.dict.yaml",
+                "sha256": "bd8bbc88ae782ebae1dc56b1b04cfc8ff9783375fabd6c7ad4fdbb2239445773",
+                "size": 45091077
+              },
+              {
+                "path": "zi.dict.yaml",
+                "sha256": "6adee15182755d6bb675b86cbe89ffcd4663cd8f7e217e9b5bc72d28473946c3",
+                "size": 616522
+              },
+              {
+                "path": "lianxiang.dict.yaml",
+                "sha256": "6dadc5ff09a498d77ff6923b13a417c017868918cb188981e5b0d336f4c29830",
+                "size": 7842660
+              },
+              {
+                "path": "duoyin.dict.yaml",
+                "sha256": "1e460289e172df88472050fdae40e18b18749ac5a8e674383d94d4e61fdc8f88",
+                "size": 142336
+              },
+              {
+                "path": "shici.dict.yaml",
+                "sha256": "515c0b91c8d25fb0bcdd1b581f01edce93ac21406e76f4c095f614c7908e9789",
+                "size": 16424712
+              },
+              {
+                "path": "diming.dict.yaml",
+                "sha256": "e5519b85e37159fdf5f71ca342d4b0dfcc9e89847012b2e38f6d8904e8cd3193",
+                "size": 3147736
+              },
+              {
+                "path": "wuzhong.dict.yaml",
+                "sha256": "6b0217acf79ec51f3edf8533f51506f9ae4104608c152c8c125eaa691ec44082",
+                "size": 2014033
+              },
+              {
+                "path": "renming.dict.yaml",
+                "sha256": "bfd5439b6b1db4453ecba7bccf33948ecfdff33cfc931f1b97db0fb889400b2b",
+                "size": 558210
+              },
+              {
+                "path": "mingren.dict.yaml",
+                "sha256": "80f169636d768114e97cf11ccf652333ada4db2e235f47aeba7baf808256338f",
+                "size": 551174
+              },
+              {
+                "path": "yiren.dict.yaml",
+                "sha256": "0ae50f62844eb04f736fec9442707beb5938220b959db9ecfdca0890db809f39",
+                "size": 361727
+              },
+              {
+                "path": "huaxue.dict.yaml",
+                "sha256": "d886b18c68541a94fb0c189bb0c5e00f77fef99f9d2e14c80bf3d6cd477e9070",
+                "size": 793045
+              },
+              {
+                "path": "yixue.dict.yaml",
+                "sha256": "a38c29aef6130aff840ab94bd83641ab6061226ca0ebfef007b0ab8fd5f5eaf8",
+                "size": 826294
+              },
+              {
+                "path": "yaopin.dict.yaml",
+                "sha256": "9596228b5a9ef5cc9202653d3b7da599900182a064bc9b8538781d9bd9c45c4d",
+                "size": 574422
+              },
+              {
+                "path": "taifeng.dict.yaml",
+                "sha256": "da4e7a67f7c399bc27ee7227f669dc023eea722f1f369637100c2f57087ddf10",
+                "size": 8372
+              }
+            ]
+          }
         },
         "wubi86": {
           "license": "GPL-3.0-only",
@@ -28,7 +107,26 @@
           "raw_size": 8052736,
           "zst_path": "lexicons-v20261202/wubi86-base-1.alx.zst",
           "zst_sha256": "c8fc6fb2a48d0cfb63481aba36ab0c5e83b17e8fcc54e3fe6a327125ce549b66",
-          "zst_size": 3581450
+          "zst_size": 3581450,
+          "build_input": {
+            "note": "Build input is the unpublished private corpus (sibling auritype-corpus); only this provenance record is published.",
+            "corpus_path": "../auritype-corpus/wubi",
+            "source_url": "https://github.com/gaboolic/rime-frost",
+            "source_license": "GPL-3.0-only",
+            "converter": "libauri: make lexicon-build-wubi --code-space wubi86",
+            "files": [
+              {
+                "path": "wubi86.chars.dict.yaml",
+                "sha256": "c2adeceb8b670d6e33798517a432b479bf657df312eae6b2be88cc1a7eb0ad92",
+                "size": 548378
+              },
+              {
+                "path": "wubi86.words.dict.yaml",
+                "sha256": "fa489d4e9d5d77dde5c631c73aa3731e91032ab9d54c8f3dc5a3169fa00167f2",
+                "size": 3662526
+              }
+            ]
+          }
         },
         "wubi98": {
           "license": "UNLICENSE",
@@ -39,7 +137,26 @@
           "raw_size": 4345856,
           "zst_path": "lexicons-v20261202/wubi98-base-1.alx.zst",
           "zst_sha256": "da20e7d7a78516c6824306b1bc117eb2ff04b2d1561fb870b48d532add49509c",
-          "zst_size": 1350291
+          "zst_size": 1350291,
+          "build_input": {
+            "note": "Build input is the unpublished private corpus (sibling auritype-corpus); only this provenance record is published.",
+            "corpus_path": "../auritype-corpus/wubi",
+            "source_url": "https://github.com/yanhuacuo/98wubi-tables",
+            "source_license": "UNLICENSE",
+            "converter": "libauri: make lexicon-build-wubi --code-space wubi98 (freq-source=wubi86.chars.dict.yaml)",
+            "files": [
+              {
+                "path": "wubi98.dict.yaml",
+                "sha256": "9caa135fbabcd5a83e4c42243aab7ac52409601f4d2ee7181ae5d45ca40cc027",
+                "size": 2567907
+              },
+              {
+                "path": "charset/GB18030-27533.txt",
+                "sha256": "79c9495006c5518a8e0d5c518862da86326c19b9233c913909767f39ce6e0f18",
+                "size": 436272
+              }
+            ]
+          }
         }
       }
     }
