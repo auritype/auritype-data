@@ -12,8 +12,7 @@ Section: misc
 Architecture: all
 Multi-Arch: foreign
 Depends:
- ${misc:Depends},
- libauri1 (>= 2.0.0)
+ ${misc:Depends}
 Description: static Pinyin lexicon data for AuriType (AURILEX)
  Memory-mapped read-only Pinyin lexicon segment derived from rime-wanxiang
  (CC-BY-4.0). Shared across IBus, Fcitx5, and Wayland frontends.
@@ -23,8 +22,7 @@ Section: misc
 Architecture: all
 Multi-Arch: foreign
 Depends:
- ${misc:Depends},
- libauri1 (>= 2.0.0)
+ ${misc:Depends}
 Description: static Wubi 86/98 lexicon data for AuriType (AURILEX)
  Memory-mapped read-only Wubi 86 (GPL-3.0-only, rime-frost) and Wubi 98
  (UNLICENSE, 98wubi-tables) lexicon segments.
@@ -34,8 +32,7 @@ Section: non-free/misc
 Architecture: all
 Multi-Arch: foreign
 Depends:
- ${misc:Depends},
- libauri1 (>= 2.0.0)
+ ${misc:Depends}
 Description: optional on-device 4M neural rerank weights for AuriType
  Quantized int8 safetensors weights for synchronous candidate noise filtering
  installed to /usr/share/auritype/models/auri-rerank-4m.safetensors.

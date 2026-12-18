@@ -1,0 +1,32 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Manifest, version & packaging validation
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install validation tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            python3 zstd debhelper dpkg-dev rpm
+      - name: Version gate (VERSION <-> changelog)
+        run: bash scripts/check-version.sh
+      - name: Manifest & metadata validation (no network, no binaries)
+        run: bash scripts/validate-data.sh
+      - name: Shell syntax check
+        run: |
+          for s in scripts/*.sh; do bash -n "$s"; done
+      - name: Packaging metadata sanity (changelog parses, manifest parses)
+        run: |
+          dpkg-parsechangelog -l packaging/debian/changelog > /dev/null
+          python3 -c "import json; json.load(open('data-manifest.json')); print('data-manifest.json parses')"

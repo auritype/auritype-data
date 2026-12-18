@@ -4,6 +4,20 @@
 *.alx.zst
 *.safetensors
 *.deb
+*.ddeb
 *.rpm
 *.changes
 *.buildinfo
+
+# Debian/RPM build residue (builds normally stage into a temp dir)
+/packaging/debian/.debhelper/
+/packaging/debian/tmp/
+/packaging/debian/auritype-pinyin-data/
+/packaging/debian/auritype-wubi-data/
+/packaging/debian/auritype-model-4m/
+/packaging/debian/files
+/packaging/debian/*.substvars
+/packaging/debian/*.debhelper
+/packaging/debian/*.debhelper.log
+/packaging/debian/debhelper-build-stamp
+/packaging/rpm/.rpmbuild/

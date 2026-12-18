@@ -5,6 +5,8 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DATA_STAGE="${1:-${ROOT}/downloaded}"
 OUT_DIR="${2:-${ROOT}/dist/packages}"
+
+bash "${ROOT}/scripts/check-version.sh"
 mkdir -p "${OUT_DIR}"
 
 STAGE="$(mktemp -d "${TMPDIR:-/tmp}/auritype-data-deb-XXXXXX")"

@@ -15,12 +15,40 @@ binaries are distributed via GitHub Releases and mirrorable via `AURI_DATA_MIRRO
 | `auritype-wubi-data` (`wubi86` / `wubi98`) | **GPL-3.0-only** / **UNLICENSE** | Yes | rime-frost / 98wubi-tables |
 | `auritype-model-4m` (`auri-rerank-4m`) | **LicenseRef-AuriRerank-Model** | No (`Recommends` only) | See `models/auri-rerank-4m/NOTICE` |
 
-## Fetching Assets (Mirror & Air-Gap Friendly)
+## Development install (deb and rpm hosts)
+
+`make fetch` downloads the binaries. `sudo make install` copies them to
+`/usr/share/auritype/{lexicons,models}`. That is the same tree the `.deb` and
+`.rpm` packages install; the package format is not a prerequisite for developing.
 
 ```bash
-# Default: GitHub Releases (zstd compressed)
-bash scripts/fetch-data.sh --out ./downloaded
+make fetch
+sudo make install
 
-# Mainland China / intranet HTTP mirror or local offline directory
-AURI_DATA_MIRROR=file:///mnt/usb/auritype-data bash scripts/fetch-data.sh --out ./downloaded
+# Mainland China / intranet HTTP mirror or a local offline directory
+AURI_DATA_MIRROR=file:///mnt/usb/auritype-data make fetch
+sudo make install
 ```
+
+Set `AURI_MIRROR` once instead of per-repo mirrors (specific variables such
+as `AURI_DATA_MIRROR` still take precedence). The preferred layout is **flat**:
+one directory/URL holding every asset from every repo by basename. Release
+layout (`<mirror>/<tag>/…`) and the org layout
+(`<mirror>/auritype-data/releases/download/<tag>/…`) are tried as fallbacks,
+and lexicon `manifest.json` files come from this repo, so a mirror only needs
+the binaries themselves.
+
+Build such a directory (or a single archive of it) from whatever is already
+on the machine — hardlinked, with a merged `SHA256SUMS` — then copy/serve it
+anywhere and point all repos at it:
+
+```bash
+make export-mirror                                   # -> dist/mirror/
+make export-mirror TAR=zst                           # -> dist/auritype-assets.tar.zst
+export AURI_MIRROR=/mnt/usb/auritype-assets          # or https://your-host/auritype/
+make fetch                                           # here, in libauri, in ibus-auritype
+```
+
+Verified blobs are cached by SHA-256 under
+`${AURI_CACHE_DIR:-~/.cache/auritype}/sha256/`, shared with `libauri`'s
+lexicon fetcher, so each asset is downloaded only once.

@@ -9,10 +9,13 @@ BuildArch:      noarch
 %description
 Platform-independent AURILEX lexicons and optional 4M neural rerank weights.
 
+# NOTE: the data packages intentionally do not depend on libauri1. Engine
+# compatibility is expressed by data-manifest.json (min_libauri_version) and
+# enforced by frontends, so the same data packages serve every platform.
+
 %package -n auritype-pinyin-data
 Summary:        Static Pinyin lexicon data for AuriType (AURILEX)
 License:        CC-BY-4.0
-Requires:       libauri1 >= 2.0.0
 
 %description -n auritype-pinyin-data
 Memory-mapped read-only Pinyin lexicon segment derived from rime-wanxiang.
@@ -20,7 +23,6 @@ Memory-mapped read-only Pinyin lexicon segment derived from rime-wanxiang.
 %package -n auritype-wubi-data
 Summary:        Static Wubi 86/98 lexicon data for AuriType (AURILEX)
 License:        GPL-3.0-only AND Unlicense
-Requires:       libauri1 >= 2.0.0
 
 %description -n auritype-wubi-data
 Memory-mapped read-only Wubi 86 and Wubi 98 lexicon segments.
@@ -28,7 +30,6 @@ Memory-mapped read-only Wubi 86 and Wubi 98 lexicon segments.
 %package -n auritype-model-4m
 Summary:        Optional on-device 4M neural rerank weights for AuriType
 License:        LicenseRef-AuriRerank-Model
-Requires:       libauri1 >= 2.0.0
 
 %description -n auritype-model-4m
 Quantized int8 safetensors weights for synchronous candidate noise filtering.
@@ -37,11 +38,17 @@ Quantized int8 safetensors weights for synchronous candidate noise filtering.
 SRC_ROOT="${AURI_SRC_ROOT:-%{_builddir}}"
 STAGE="${AURI_DATA_STAGE:-${SRC_ROOT}/downloaded}"
 for space in pinyin wubi86 wubi98; do
-  install -d "%{buildroot}/usr/share/auritype/lexicons/${space}/segments"
-  install -m 644 "${STAGE}/lexicons/${space}/manifest.json" \
+  man="${STAGE}/lexicons/${space}/manifest.json"
+  test -f "${man}" || { echo "ERROR: missing ${man}" >&2; exit 1; }
+  seg="$(sed -n 's/.*"path": *"\([^"]*\)".*/\1/p' "${man}" | head -n1)"
+  sha="$(sed -n 's/.*"sha256": *"\([0-9a-f]*\)".*/\1/p' "${man}" | head -n1)"
+  test -n "${seg}" && test -n "${sha}" || { echo "ERROR: ${space} manifest has no usable segment" >&2; exit 1; }
+  test -f "${STAGE}/lexicons/${space}/${seg}" || { echo "ERROR: missing ${STAGE}/lexicons/${space}/${seg}" >&2; exit 1; }
+  echo "${sha}  ${STAGE}/lexicons/${space}/${seg}" | sha256sum -c --quiet -
+  install -D -m 644 "${man}" \
     "%{buildroot}/usr/share/auritype/lexicons/${space}/manifest.json"
-  install -m 644 "${STAGE}/lexicons/${space}/segments/base-1.alx" \
-    "%{buildroot}/usr/share/auritype/lexicons/${space}/segments/base-1.alx"
+  install -D -m 644 "${STAGE}/lexicons/${space}/${seg}" \
+    "%{buildroot}/usr/share/auritype/lexicons/${space}/${seg}"
 done
 install -D -m 644 "${STAGE}/models/auri-rerank-4m.safetensors" \
   "%{buildroot}/usr/share/auritype/models/auri-rerank-4m.safetensors"

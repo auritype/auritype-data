@@ -1,0 +1,54 @@
+name: Release data packages
+
+# Data-package releases attach .deb/.rpm assets to the tag that published
+# the underlying lexicons/model (lexicons-vYYYYMMDD / model-4m-vX.Y.Z), the
+# same tags data-manifest.json points at. Maintainer flow:
+#   1. update VERSION + packaging/debian/changelog, rebuild/upload the raw
+#      .alx/.safetensors assets, and refresh data-manifest.json
+#   2. tag (e.g. data-v20261202) or dispatch this workflow; it fetches the
+#      published stage, builds debs/rpms, and uploads them to the release.
+on:
+  push:
+    tags:
+      - 'data-v*'
+      - 'lexicons-v*'
+      - 'model-4m-v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  packages:
+    name: Build data packages (.deb + .rpm)
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install packaging tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            build-essential debhelper dpkg-dev zstd rpm
+      - name: Version & manifest validation
+        run: make validate
+      - name: Fetch published lexicon/model stage
+        run: make fetch
+      - name: Build .deb packages
+        run: make debs
+      - name: Build .rpm packages
+        run: make rpms
+      - name: Stage release files + SHA256SUMS
+        run: |
+          mkdir -p release-files
+          cp dist/packages/*.deb dist/rpms/*.rpm release-files/
+          (cd release-files && sha256sum * > SHA256SUMS)
+      - uses: softprops/action-gh-release@v2
+        if: startsWith(github.ref, 'refs/tags/')
+        with:
+          files: release-files/*
+          generate_release_notes: true
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'workflow_dispatch'
+        with:
+          name: auritype-data-packages
+          path: release-files/*
