@@ -22,3 +22,21 @@
 
 词库或模型内容变更时，先发新的 `lexicons-v*` / `model-4m-v*`（含 SHA256SUMS），
 更新 `data-manifest.json`，再发新的 `data-v*`。
+
+## 签名、SBOM 与 attestation
+
+数据包 workflow 会为每个 `data-v*` Release 生成
+`auritype-data-sbom.spdx.json`，用 `RELEASE_SIGNING_KEY` secret 对
+`SHA256SUMS` 做 SSH 签名（`SHA256SUMS.sig`，命名空间
+`auritype-releases`），并为全部资产生成 build-provenance attestation。
+验证方法见根目录 `SIGNING.md`。
+
+手工发布的 `lexicons-v*` / `model-4m-v*` Release 同样要带
+`SHA256SUMS.sig`：`SHA256SUMS` 生成后用项目 release-signing 私钥
+（Ed25519）以命名空间 `auritype-releases` 签名，连同 `.sig` 一起上传。
+
+## tag 命名（决策记录）
+
+数据包 tag 用 `data-vYYYYMMDD`（与 VERSION 日期部分对应），词库/模型
+原始资产 tag 用 `lexicons-vYYYYMMDD` / `model-4m-vX.Y.Z`，各司其职，
+不再调整。已发布的 tag 视为不可变。
