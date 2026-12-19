@@ -18,8 +18,13 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   packages:
+    timeout-minutes: 30
     name: Build data packages (.deb + .rpm)
     runs-on: ubuntu-24.04
     steps:
