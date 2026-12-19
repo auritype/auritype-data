@@ -1,18 +1,20 @@
 name: Release data packages
 
-# Data-package releases attach .deb/.rpm assets to the tag that published
-# the underlying lexicons/model (lexicons-vYYYYMMDD / model-4m-vX.Y.Z), the
-# same tags data-manifest.json points at. Maintainer flow:
-#   1. update VERSION + packaging/debian/changelog, rebuild/upload the raw
-#      .alx/.safetensors assets, and refresh data-manifest.json
-#   2. tag (e.g. data-v20261202) or dispatch this workflow; it fetches the
-#      published stage, builds debs/rpms, and uploads them to the release.
+# Data-package releases (data-v*) publish the packaged .deb/.rpm assets for
+# the CURRENT VERSION on a dedicated release. The raw lexicon/model assets
+# stay on their own immutable tags (lexicons-vYYYYMMDD / model-4m-vX.Y.Z,
+# the tags data-manifest.json points at); this workflow only consumes them.
+# Maintainer flow:
+#   1. update VERSION + packaging/debian/changelog (scripts/set-version.sh)
+#   2. tag data-v<VERSION-date> (e.g. data-v20261218) or dispatch; the
+#      workflow fetches the published stage, builds debs/rpms, and uploads
+#      them with a SHA256SUMS covering every asset.
+# Lexicon/model tags are cut manually with their own SHA256SUMS (see
+# docs/RELEASING.md); pushing them no longer triggers this workflow.
 on:
   push:
     tags:
       - 'data-v*'
-      - 'lexicons-v*'
-      - 'model-4m-v*'
   workflow_dispatch:
 
 permissions:
@@ -42,6 +44,8 @@ jobs:
         run: make debs
       - name: Build .rpm packages
         run: make rpms
+      - name: Verify staged packages against manifests
+        run: bash scripts/verify-packages.sh dist
       - name: Stage release files + SHA256SUMS
         run: |
           mkdir -p release-files
