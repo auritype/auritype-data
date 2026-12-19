@@ -35,6 +35,8 @@ jobs:
       attestations: write
     steps:
       - uses: actions/checkout@v7
+      - name: Tag must match VERSION date
+        run: bash scripts/check-release-tag.sh
       - name: Install packaging tools
         run: |
           sudo apt-get update

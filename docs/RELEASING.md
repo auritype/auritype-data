@@ -17,6 +17,7 @@
 2. `make validate && make fetch && make debs`，RPM 在有 rpmbuild 的环境
    `make rpms`，然后 `bash scripts/verify-packages.sh dist`。
 3. 确认 `main` CI 绿。打 tag `data-vYYYYMMDD`（日期与 VERSION 的日期一致）并推送。
+   日期不一致时，打包 workflow 在构建前失败。
 4. workflow 会 fetch 已发布的词库/模型、打包、校验内容哈希、上传 Release。
 5. 通知 ibus 更新 `AURITYPE_DATA_PACKAGES_TAG` 与 `AURITYPE_DATA_DEB_VERSION`。
 

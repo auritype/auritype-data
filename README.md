@@ -33,11 +33,16 @@ manual copying or hashing:
    hashes in `data-manifest.json`, assembles `dist/release-assets/<tag>/`,
    and self-validates (hash verification included):
    `make stage-lexicons BUILD_OUT=<build-root>`
-4. For a new release, bump `VERSION`, `packaging/debian/changelog`, and
-   `lexicons_tag` (+ paths) in `data-manifest.json`; `make validate`
-5. Commit, tag (`lexicons-vYYYYMMDD` and/or `data-v*`), and upload
-   `dist/release-assets/<tag>/` to the GitHub Release; the release workflow
-   then builds the deb/rpm packages and attaches them to the same tag.
+4. For a new release, run `bash scripts/set-version.sh YYYY.MM.DD-N "summary"`
+   and, when lexicon or model bytes changed, update `lexicons_tag` /
+   `model_4m_tag` (+ paths) in `data-manifest.json`; `make validate`
+5. Publish the raw assets first: tag `lexicons-vYYYYMMDD` and/or
+   `model-4m-vX.Y.Z`, upload `dist/release-assets/<tag>/`, and attach
+   `SHA256SUMS` plus `SHA256SUMS.sig` (see `docs/RELEASING.md` and
+   `SIGNING.md`). Pushing those tags does **not** build packages.
+6. Then tag `data-vYYYYMMDD` (the date must match `VERSION`). That tag runs
+   the package workflow, which builds the `.deb` / `.rpm` assets and publishes
+   them on the `data-v*` Release.
 
 ## Licenses (DFSG / Distro Separation)
 
