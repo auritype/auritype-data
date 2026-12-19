@@ -23,7 +23,7 @@ jobs:
     name: Build data packages (.deb + .rpm)
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Install packaging tools
         run: |
           sudo apt-get update
@@ -42,12 +42,12 @@ jobs:
           mkdir -p release-files
           cp dist/packages/*.deb dist/rpms/*.rpm release-files/
           (cd release-files && sha256sum * > SHA256SUMS)
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         if: startsWith(github.ref, 'refs/tags/')
         with:
           files: release-files/*
           generate_release_notes: true
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: github.event_name == 'workflow_dispatch'
         with:
           name: auritype-data-packages
