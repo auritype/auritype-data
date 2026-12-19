@@ -68,3 +68,7 @@ install -D -m 644 "${SRC_ROOT}/models/auri-rerank-4m/NOTICE" \
 /usr/share/auritype/models/auri-rerank-4m.safetensors
 /usr/share/auritype/models/auri-rerank-4m.LICENSE
 /usr/share/auritype/models/auri-rerank-4m.NOTICE
+
+%changelog
+* Sat Dec 19 2026 AuriType Group <dev@auritype.com> - 2026.12.19-1
+- Publish packaged deb/rpm on a dedicated data-v release with SHA256SUMS; package workflow no longer triggers from lexicons/model tags.

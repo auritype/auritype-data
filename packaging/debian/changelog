@@ -1,3 +1,9 @@
+auritype-data (2026.12.19-1) unstable; urgency=medium
+
+  * Publish packaged deb/rpm on a dedicated data-v release with SHA256SUMS; package workflow no longer triggers from lexicons/model tags.
+
+ -- AuriType Group <dev@auritype.com>  Sat, 19 Dec 2026 15:13:58 +0800
+
 auritype-data (2026.12.18-1) unstable; urgency=medium
 
   * Add CC-BY-4.0 LICENSE for the pinyin space and a root BSD-3 LICENSE;
