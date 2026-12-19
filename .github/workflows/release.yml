@@ -50,6 +50,8 @@ jobs:
         run: make rpms
       - name: Verify staged packages against manifests
         run: bash scripts/verify-packages.sh dist
+      - name: Prepare SBOM output directory
+        run: mkdir -p sbom-out
       - name: Generate SBOM (SPDX JSON)
         uses: anchore/sbom-action@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
         with:
